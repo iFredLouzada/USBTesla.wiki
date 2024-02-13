@@ -6,6 +6,3 @@ Step 1: [Prepare your Raspberry Pi Zero](https://github.com/iFredLouzada/USBTesl
 
 Step 2: [Connect to your Raspberry Pi Zero](https://github.com/iFredLouzada/USBTesla/wiki/Power-On-and-Connect-to-the-Raspberry-Pi)
 
-Roadmap:
-- Add the option to automatically install and configure Samba for easier file sharing with your computer
-- Add "something" to randomize lockchime.wav sounds every x amount of time
